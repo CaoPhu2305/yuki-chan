@@ -1,0 +1,38 @@
+[project]
+name = "anime-n3-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "CaoPhu2305", email = "quocphu02032005@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.34.0",
+    "chromadb>=1.5.9",
+    "langchain-chroma>=1.2.0",
+    "langchain-classic>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.4",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-openai>=1.8.9",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.3.3",
+    "openai>=3.68.0",
+    "opencv-python-headless>=5.1.0.95",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "sentence-transformers>=6.3.0",
+    "telegram>=0.0.1",
+    "tqdm>=4.70.1",
+    "yomitoku>=0.16.3",
+]
+
+[project.scripts]
+anime-n3-agent = "anime_n3_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
